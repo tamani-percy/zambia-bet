@@ -1,0 +1,182 @@
+[
+  {
+    "id": 4,
+    "badgeIcon": "i-lucide-landmark",
+    "badgeColor": "error",
+    "eventName": "National Budget Speech",
+    "eventLocation": "Parliament of Zambia",
+    "eventDescription": "Will fuel subsidies be mentioned?",
+    "eventTime": "FRIDAY 10:00",
+    "live": false,
+    "tag": { "id": 1, "name": "Politics", "type": "POLITICS" },
+    "oddsCardCondition": [
+      { "condition": "YES", "odds": 1.55 },
+      { "condition": "NO", "odds": 2.60 }
+    ]
+  },
+  {
+    "id": 5,
+    "badgeIcon": "i-lucide-mic",
+    "badgeColor": "primary",
+    "eventName": "Yo Maps New Release",
+    "eventLocation": "Zambian Music Scene",
+    "eventDescription": "Will the song trend #1 in 24hrs?",
+    "eventTime": "TONIGHT",
+    "live": false,
+    "tag": { "id": 2, "name": "Entertainment", "type": "ENTERTAINMENT" },
+    "oddsCardCondition": [
+      { "condition": "YES", "odds": 1.40 },
+      { "condition": "NO", "odds": 3.10 }
+    ]
+  },
+  {
+    "id": 6,
+    "badgeIcon": "i-lucide-users",
+    "badgeColor": "warning",
+    "eventName": "Political Press Conference",
+    "eventLocation": "Lusaka",
+    "eventDescription": "Will the word 'corruption' be mentioned?",
+    "eventTime": "TODAY",
+    "live": false,
+    "tag": { "id": 1, "name": "Politics", "type": "POLITICS" },
+    "oddsCardCondition": [
+      { "condition": "YES", "odds": 1.20 },
+      { "condition": "NO", "odds": 4.80 }
+    ]
+  },
+  {
+    "id": 7,
+    "badgeIcon": "i-lucide-bus",
+    "badgeColor": "info",
+    "eventName": "Public Transport",
+    "eventLocation": "Lusaka CBD",
+    "eventDescription": "Will bus fares increase this month?",
+    "eventTime": "END OF MONTH",
+    "live": false,
+    "tag": { "id": 3, "name": "Economy", "type": "ECONOMY" },
+    "oddsCardCondition": [
+      { "condition": "YES", "odds": 2.00 },
+      { "condition": "NO", "odds": 1.75 }
+    ]
+  },
+  {
+    "id": 8,
+    "badgeIcon": "i-lucide-volleyball",
+    "badgeColor": "success",
+    "eventName": "Chipolopolo Match",
+    "eventLocation": "International Fixture",
+    "eventDescription": "Total goals scored by Zambia",
+    "eventTime": "MATCH DAY",
+    "live": false,
+    "tag": { "id": 4, "name": "Football", "type": "SPORT" },
+    "oddsCardCondition": [
+      { "condition": "OVER 1.5 GOALS", "odds": 2.30 },
+      { "condition": "UNDER 1.5 GOALS", "odds": 1.55 }
+    ]
+  },
+  {
+    "id": 9,
+    "badgeIcon": "i-lucide-tv",
+    "badgeColor": "secondary",
+    "eventName": "ZNBC Evening News",
+    "eventLocation": "National TV",
+    "eventDescription": "Will power cuts be mentioned?",
+    "eventTime": "19:00",
+    "live": false,
+    "tag": { "id": 1, "name": "Politics", "type": "POLITICS" },
+    "oddsCardCondition": [
+      { "condition": "YES", "odds": 1.35 },
+      { "condition": "NO", "odds": 3.60 }
+    ]
+  },
+  {
+    "id": 10,
+    "badgeIcon": "i-lucide-smile",
+    "badgeColor": "warning",
+    "eventName": "Zambian Jokes",
+    "eventLocation": "Social Media",
+    "eventDescription": "Will a meme trend about load shedding?",
+    "eventTime": "TODAY",
+    "live": false,
+    "tag": { "id": 5, "name": "Fun", "type": "FUN" },
+    "oddsCardCondition": [
+      { "condition": "YES", "odds": 1.15 },
+      { "condition": "NO", "odds": 6.00 }
+    ]
+  },
+  {
+    "id": 11,
+    "badgeIcon": "i-lucide-shopping-cart",
+    "badgeColor": "error",
+    "eventName": "Meal Meal Price Check",
+    "eventLocation": "Lusaka Markets",
+    "eventDescription": "Will price exceed K300?",
+    "eventTime": "THIS WEEK",
+    "live": false,
+    "tag": { "id": 3, "name": "Economy", "type": "ECONOMY" },
+    "oddsCardCondition": [
+      { "condition": "YES", "odds": 2.75 },
+      { "condition": "NO", "odds": 1.45 }
+    ]
+  },
+  {
+    "id": 12,
+    "badgeIcon": "i-lucide-cloud",
+    "badgeColor": "info",
+    "eventName": "Copperbelt Weather",
+    "eventLocation": "Kitwe",
+    "eventDescription": "Will it rain before 18:00?",
+    "eventTime": "TODAY",
+    "live": false,
+    "tag": { "id": 6, "name": "Weather", "type": "WEATHER" },
+    "oddsCardCondition": [
+      { "condition": "YES", "odds": 1.90 },
+      { "condition": "NO", "odds": 1.90 }
+    ]
+  },
+  {
+    "id": 13,
+    "badgeIcon": "i-lucide-wifi",
+    "badgeColor": "primary",
+    "eventName": "Internet Stability",
+    "eventLocation": "Nationwide",
+    "eventDescription": "Will mobile data go down today?",
+    "eventTime": "TODAY",
+    "live": false,
+    "tag": { "id": 7, "name": "Technology", "type": "TECH" },
+    "oddsCardCondition": [
+      { "condition": "YES", "odds": 1.60 },
+      { "condition": "NO", "odds": 2.40 }
+    ]
+  },
+  {
+    "id": 14,
+    "badgeIcon": "i-lucide-users-round",
+    "badgeColor": "success",
+    "eventName": "Zambian Influencer Drama",
+    "eventLocation": "Facebook & TikTok",
+    "eventDescription": "Public apology posted within 24hrs?",
+    "eventTime": "TODAY",
+    "live": false,
+    "tag": { "id": 2, "name": "Entertainment", "type": "ENTERTAINMENT" },
+    "oddsCardCondition": [
+      { "condition": "YES", "odds": 1.70 },
+      { "condition": "NO", "odds": 2.10 }
+    ]
+  },
+  {
+    "id": 15,
+    "badgeIcon": "i-lucide-music",
+    "badgeColor": "secondary",
+    "eventName": "Zed Beats Chart",
+    "eventLocation": "Radio Rotation",
+    "eventDescription": "Local song beats international hit?",
+    "eventTime": "THIS WEEK",
+    "live": false,
+    "tag": { "id": 2, "name": "Entertainment", "type": "ENTERTAINMENT" },
+    "oddsCardCondition": [
+      { "condition": "YES", "odds": 2.80 },
+      { "condition": "NO", "odds": 1.40 }
+    ]
+  }
+]
